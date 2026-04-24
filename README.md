@@ -80,3 +80,8 @@ Tous ces endpoints nécessitent un header `Authorization: Bearer <token>`.
 
 ## Tests
 Une collection Postman est disponible dans le dossier `/docs` (ou via le fichier JSON à la racine).
+
+## 📄 Licence
+Ce projet est sous licence MIT.
+
+
